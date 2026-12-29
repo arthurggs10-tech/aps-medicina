@@ -1,6 +1,6 @@
 // Guarda o app no aparelho para abrir sem internet. Os estudos não passam por aqui:
 // ficam no armazenamento do navegador.
-const version='6541348cbeae',files=["index.html", "icone-180.png", "icone-192.png", "icone-512.png", "icone-recorte-512.png", "manifest.webmanifest"];
+const version='11917190f343',files=["index.html", "icone-180.png", "icone-192.png", "icone-512.png", "icone-recorte-512.png", "manifest.webmanifest"];
 const prefix='aps-medicina:'+self.registration.scope+':',current=prefix+version;
 self.addEventListener('install',event=>event.waitUntil(
  caches.open(current).then(cache=>cache.addAll(files.map(file=>new Request(file,{cache:'reload'}))))
